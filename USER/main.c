@@ -55,7 +55,7 @@ int main(void)
 	  // 3. 报警与显示逻辑判断：距离在10cm以内报警并显示文字
         if (distance > 0 && distance <= 10.0f)
         {
-           // BEEP_ON();  // 开启蜂鸣器报警
+            BEEP_ON();  // 开启蜂鸣器报警
             
             // 在 y=40 位置显示 “警告：距离过近”
             OLED_ShowChinese(0,  40, 2, 16, 1);  // 显示“警” (索引2)
