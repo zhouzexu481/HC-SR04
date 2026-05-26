@@ -52,7 +52,7 @@ void OLED_DisplayTurn(u8 i)
 //延时
 void IIC_delay(void)
 {
-	u8 t=3;
+	u8 t=10;
 	while(t--);
 }
 
@@ -475,7 +475,7 @@ void OLED_Init(void)
 	GPIO_InitTypeDef  GPIO_InitStructure;
  	RCC_APB2PeriphClockCmd(OLED_SCL_GPIO_CLK|OLED_SDA_GPIO_CLK, ENABLE);	 //使能A端口时钟
 	GPIO_InitStructure.GPIO_Pin = OLED_SCL_PIN;	 
- 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_OD; 		 //推挽输出
+ 	GPIO_InitStructure.GPIO_Mode = GPIO_Mode_Out_PP; 		 //推挽输出
 	GPIO_InitStructure.GPIO_Speed = GPIO_Speed_50MHz;//速度50MHz
  	GPIO_Init(OLED_SCL_PROT, &GPIO_InitStructure);	  //初始化PA0,1
  	GPIO_SetBits(OLED_SCL_PROT,OLED_SCL_PIN);

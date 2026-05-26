@@ -1,7 +1,7 @@
 .\objects\main.o: main.c
 .\objects\main.o: stm32f10x.h
 .\objects\main.o: ..\CORE\core_cm3.h
-.\objects\main.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\main.o: system_stm32f10x.h
 .\objects\main.o: stm32f10x_conf.h
 .\objects\main.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h
@@ -30,12 +30,13 @@
 .\objects\main.o: ..\STM32F10x_FWLib\inc\misc.h
 .\objects\main.o: ..\HARDWARE\LED\led.h
 .\objects\main.o: ..\SYSTEM\usart\usart.h
-.\objects\main.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdio.h
+.\objects\main.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdio.h
 .\objects\main.o: ..\SYSTEM\delay\delay.h
 .\objects\main.o: ..\HARDWARE\OLED\oled.h
 .\objects\main.o: ..\SYSTEM\sys\sys.h
-.\objects\main.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdlib.h
+.\objects\main.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdlib.h
 .\objects\main.o: ..\HARDWARE\HC-SR04\ultrasonic.h
 .\objects\main.o: ..\SYSTEM\adc\adcx.h
-.\objects\main.o: E:\Keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\main.o: D:\keil5\ARM\ARMCC\Bin\..\include\math.h
 .\objects\main.o: ..\SYSTEM\timer\timer.h
+.\objects\main.o: ..\HARDWARE\BEEP\beep.h

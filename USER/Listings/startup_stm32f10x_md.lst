@@ -460,10 +460,10 @@ ARM Macro Assembler    Page 8
 
 
 ork --depend=.\objects\startup_stm32f10x_md.d -o.\objects\startup_stm32f10x_md.
-o -I.\RTE\_DHT11 -IE:\Keil\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include -IE
-:\Keil\ARM\CMSIS\Include --predefine="__MICROLIB SETA 1" --predefine="__UVISION
-_VERSION SETA 525" --predefine="STM32F10X_MD SETA 1" --list=.\listings\startup_
-stm32f10x_md.lst ..\CORE\startup_stm32f10x_md.s
+o -I.\RTE\_DHT11 -ID:\keil5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.1\Device\Include -I
+D:\keil5\ARM\CMSIS\Include --predefine="__MICROLIB SETA 1" --predefine="__UVISI
+ON_VERSION SETA 524" --predefine="STM32F10X_MD SETA 1" --list=.\listings\startu
+p_stm32f10x_md.lst ..\CORE\startup_stm32f10x_md.s
 
 
 

@@ -28,8 +28,8 @@
 #define 	ULTRASONIC_TRIG_GPIO_PIN					GPIO_Pin_5
 #define 	ULTRASONIC_ECHO_GPIO_PIN					GPIO_Pin_6
 
-#define 	TRIG_Send  PAout(0)
-#define 	ECHO_Reci  PAin(1)
+#define 	TRIG_Send  PAout(5)
+#define 	ECHO_Reci  PAin(6)
 
 /*********************END**********************/
 

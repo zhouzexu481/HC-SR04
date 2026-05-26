@@ -5,6 +5,7 @@
 #include "oled.h"
 #include "ultrasonic.h"
 #include "timer.h"
+#include "beep.h"
 
 /*****************辰哥单片机设计******************
 											STM32
@@ -31,6 +32,7 @@ int main(void)
 	LED_Init();
 	LED_On();
 	Ultrasonic_Init();
+	Beep_Init();
 	USART1_Config();//串口初始化
 	
 	OLED_Init();
@@ -49,7 +51,30 @@ int main(void)
 		LED_Toggle();
 		distance = UltrasonicGetLength();
 		OLED_ShowNum(40,20,distance,2,16,1);
-		delay_ms(50);	//延时50ms
+		
+	  // 3. 报警与显示逻辑判断：距离在10cm以内报警并显示文字
+        if (distance > 0 && distance <= 10.0f)
+        {
+           // BEEP_ON();  // 开启蜂鸣器报警
+            
+            // 在 y=40 位置显示 “警告：距离过近”
+            OLED_ShowChinese(0,  40, 2, 16, 1);  // 显示“警” (索引2)
+            OLED_ShowChinese(16, 40, 3, 16, 1);  // 显示“告” (索引3)
+            OLED_ShowChar(32,    40, ':', 16, 1); // 显示“:”
+            OLED_ShowChinese(48, 40, 0, 16, 1);  // 显示“距” (索引0)
+            OLED_ShowChinese(64, 40, 1, 16, 1);  // 显示“离” (索引1)
+            OLED_ShowChinese(80, 40, 4, 16, 1);  // 显示“过” (索引4)
+            OLED_ShowChinese(96, 40, 5, 16, 1);  // 显示“近” (索引5)
+        }
+        else
+        {
+            BEEP_OFF(); // 关闭蜂鸣器报警
+            
+            // 距离恢复正常后，用16个空格清除 y=40 这一行的残留警告文字
+            OLED_ShowString(0, 40, "                ", 16, 1); 
+        }
+        
+        delay_ms(50);   // 延时50ms
 
   }
 }

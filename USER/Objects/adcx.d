@@ -2,7 +2,7 @@
 .\objects\adcx.o: ..\SYSTEM\adc\adcx.h
 .\objects\adcx.o: ..\USER\stm32f10x.h
 .\objects\adcx.o: ..\CORE\core_cm3.h
-.\objects\adcx.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\adcx.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\adcx.o: ..\USER\system_stm32f10x.h
 .\objects\adcx.o: ..\USER\stm32f10x_conf.h
 .\objects\adcx.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h

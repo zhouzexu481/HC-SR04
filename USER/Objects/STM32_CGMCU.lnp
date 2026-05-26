@@ -5,6 +5,7 @@
 ".\objects\led.o"
 ".\objects\oled.o"
 ".\objects\ultrasonic.o"
+".\objects\beep.o"
 ".\objects\delay.o"
 ".\objects\usart.o"
 ".\objects\sys.o"

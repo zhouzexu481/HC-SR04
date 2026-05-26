@@ -2,7 +2,7 @@
 .\objects\ultrasonic.o: ..\HARDWARE\HC-SR04\ultrasonic.h
 .\objects\ultrasonic.o: ..\USER\stm32f10x.h
 .\objects\ultrasonic.o: ..\CORE\core_cm3.h
-.\objects\ultrasonic.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\ultrasonic.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\ultrasonic.o: ..\USER\system_stm32f10x.h
 .\objects\ultrasonic.o: ..\USER\stm32f10x_conf.h
 .\objects\ultrasonic.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h
@@ -31,6 +31,6 @@
 .\objects\ultrasonic.o: ..\STM32F10x_FWLib\inc\misc.h
 .\objects\ultrasonic.o: ..\SYSTEM\adc\adcx.h
 .\objects\ultrasonic.o: ..\SYSTEM\delay\delay.h
-.\objects\ultrasonic.o: E:\Keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\ultrasonic.o: D:\keil5\ARM\ARMCC\Bin\..\include\math.h
 .\objects\ultrasonic.o: ..\SYSTEM\timer\timer.h
 .\objects\ultrasonic.o: ..\SYSTEM\sys\sys.h

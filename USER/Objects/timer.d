@@ -2,7 +2,7 @@
 .\objects\timer.o: ..\SYSTEM\delay\delay.h
 .\objects\timer.o: ..\USER\stm32f10x.h
 .\objects\timer.o: ..\CORE\core_cm3.h
-.\objects\timer.o: E:\Keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\timer.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
 .\objects\timer.o: ..\USER\system_stm32f10x.h
 .\objects\timer.o: ..\USER\stm32f10x_conf.h
 .\objects\timer.o: ..\STM32F10x_FWLib\inc\stm32f10x_adc.h
@@ -33,6 +33,6 @@
 .\objects\timer.o: ..\SYSTEM\sys\sys.h
 .\objects\timer.o: ..\SYSTEM\adc\adcx.h
 .\objects\timer.o: ..\HARDWARE\LED\led.h
-.\objects\timer.o: E:\Keil\ARM\ARMCC\Bin\..\include\string.h
+.\objects\timer.o: D:\keil5\ARM\ARMCC\Bin\..\include\string.h
 .\objects\timer.o: ..\HARDWARE\HC-SR04\ultrasonic.h
-.\objects\timer.o: E:\Keil\ARM\ARMCC\Bin\..\include\math.h
+.\objects\timer.o: D:\keil5\ARM\ARMCC\Bin\..\include\math.h
